@@ -1,5 +1,16 @@
 # @ai-sdk/harness-ai-sdk
 
+## 1.0.7
+
+### Patch Changes
+
+- Updated dependencies [824f1f5]
+- Updated dependencies [bb46f0c]
+- Updated dependencies [86fbde9]
+  - ai@7.1.15
+  - @ai-sdk/harness@2.0.7
+  - @ai-sdk/tool-bash@2.0.15
+
 ## 1.0.6
 
 ### Patch Changes
