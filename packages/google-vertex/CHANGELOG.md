@@ -1,5 +1,11 @@
 # @ai-sdk/google-vertex
 
+## 4.0.247
+
+### Patch Changes
+
+- 6bf0f6c: Expose Gemini usage metadata, including token counts by modality, in Vertex image results.
+
 ## 4.0.246
 
 ### Patch Changes
